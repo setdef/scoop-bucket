@@ -1,17 +1,17 @@
 {
-    "version": "0.37.4",
+    "version": "0.37.5",
     "description": "Fledge packages software written in Ruby so that people can run it without installing Ruby. Your users download one file, unpack it wherever they like, and run it. If your app has windows, Fledge also builds an installer for each system.",
     "homepage": "https://github.com/setdef/Fledge",
     "license": "MIT",
     "architecture": {
         "64bit": {
-            "url": "https://github.com/setdef/Fledge/releases/download/v0.37.4/fledge-x64-mingw-ucrt.zip",
-            "hash": "aefe70bf0d3158f9b2df3f4589351b827253ed8dd933fbe89310f0252c552169",
+            "url": "https://github.com/setdef/Fledge/releases/download/v0.37.5/fledge-x64-mingw-ucrt.zip",
+            "hash": "0b7058efc63defa8c9114e08f97070b5c33275943b1140113c9c6580ee59b5c4",
             "extract_dir": "fledge-x64-mingw-ucrt"
         },
         "arm64": {
-            "url": "https://github.com/setdef/Fledge/releases/download/v0.37.4/fledge-aarch64-mingw-ucrt.zip",
-            "hash": "97d8ce64accfa778a27eb4dd9e137572ab36dcad0efdc4ca4b7a21011918a5a6",
+            "url": "https://github.com/setdef/Fledge/releases/download/v0.37.5/fledge-aarch64-mingw-ucrt.zip",
+            "hash": "7f4c373e2dad02895eac67256af30a99186fe4cd7ea04105ef8aa287ccfa1cb6",
             "extract_dir": "fledge-aarch64-mingw-ucrt"
         }
     },
